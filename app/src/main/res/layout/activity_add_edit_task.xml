@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F1F5F9"
+    android:layoutDirection="rtl"
     android:orientation="vertical">
 
     <LinearLayout
@@ -67,17 +68,22 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:hint="عنوان فعالیت"
+                        android:textColorHint="#475569"
                         app:boxCornerRadiusBottomEnd="12dp"
                         app:boxCornerRadiusBottomStart="12dp"
                         app:boxCornerRadiusTopEnd="12dp"
-                        app:boxCornerRadiusTopStart="12dp">
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:hintTextColor="#1E3A8A">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etTaskTitle"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:inputType="text"
-                            android:maxLines="1" />
+                            android:maxLines="1"
+                            android:textColor="#0F172A"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <com.google.android.material.textfield.TextInputLayout
@@ -86,10 +92,12 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="14dp"
                         android:hint="توضیحات (اختیاری)"
+                        android:textColorHint="#475569"
                         app:boxCornerRadiusBottomEnd="12dp"
                         app:boxCornerRadiusBottomStart="12dp"
                         app:boxCornerRadiusTopEnd="12dp"
-                        app:boxCornerRadiusTopStart="12dp">
+                        app:boxCornerRadiusTopStart="12dp"
+                        app:hintTextColor="#1E3A8A">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etTaskDescription"
@@ -97,7 +105,10 @@
                             android:layout_height="wrap_content"
                             android:gravity="top|start"
                             android:inputType="textMultiLine"
-                            android:minLines="4" />
+                            android:minLines="4"
+                            android:textColor="#0F172A"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <TextView
