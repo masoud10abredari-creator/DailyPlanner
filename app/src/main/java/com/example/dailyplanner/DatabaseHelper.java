@@ -45,7 +45,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         onCreate(db);
     }
 
-    // افزودن فعالیت جدید
     public long addTask(Task task) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
@@ -60,7 +59,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return id;
     }
 
-    // دریافت لیست تمام فعالیت‌ها
     public List<Task> getAllTasks() {
         List<Task> taskList = new ArrayList<>();
         SQLiteDatabase db = this.getReadableDatabase();
@@ -83,7 +81,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return taskList;
     }
 
-    // ویرایش کامل یک فعالیت
     public int updateTask(Task task) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
@@ -99,7 +96,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         return rows;
     }
 
-    // تغییر سریع وضعیت انجام‌شده/نشده
     public void updateTaskStatus(int taskId, boolean isDone) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();
@@ -108,7 +104,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         db.close();
     }
 
-    // حذف فعالیت
     public void deleteTask(int taskId) {
         SQLiteDatabase db = this.getWritableDatabase();
         db.delete(TABLE_TASKS, COL_ID + " = ?", new String[]{String.valueOf(taskId)});
